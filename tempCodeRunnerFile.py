@@ -1,0 +1,1 @@
+admin.indore@agrisync.gov.in
