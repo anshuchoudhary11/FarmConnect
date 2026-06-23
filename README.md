@@ -1,4 +1,4 @@
-# 🌾 AgriSync — Farmer Land Management System
+# 🌾 FarmConnect — Farmer Land Management System
 ## भारत सरकार कृषि प्रबंधन प्रणाली
 
 **Flask + MySQL | Full-Stack | Role-Based | Auto Scheme Eligibility**
